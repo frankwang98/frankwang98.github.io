@@ -23,15 +23,10 @@
   }
   filter.addEventListener('change', render);
   async function load() {
-    const all = [];
-    for (let page = 1; ; page++) {
-      const response = await fetch('https://api.github.com/users/frankwang98/repos?type=owner&sort=pushed&direction=desc&per_page=100&page=' + page);
-      if (!response.ok) throw new Error('GitHub API unavailable');
-      const batch = await response.json();
-      if (!Array.isArray(batch)) throw new Error('Unexpected response');
-      all.push(...batch.filter(r => r.private === false));
-      if (batch.length < 100) break;
-    }
+    const response = await fetch('./repositories.json');
+    if (!response.ok) throw new Error('Repository data unavailable');
+    const all = await response.json();
+    if (!Array.isArray(all)) throw new Error('Unexpected response');
     repos = all.sort((a,b) => (b.pushed_at || '').localeCompare(a.pushed_at || '') || a.name.localeCompare(b.name));
     render();
   }

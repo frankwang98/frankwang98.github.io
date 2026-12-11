@@ -30,4 +30,5 @@ done
 python3 scripts/build_blog.py
 mkdir -p dist/projects
 cp templates/repositories.html dist/projects/index.html
+cp content/repositories.json dist/projects/repositories.json
 echo 'Built dist/'

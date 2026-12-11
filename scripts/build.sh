@@ -28,4 +28,6 @@ for source in content/articles/*.md; do
   render "$source" "dist/articles/$name.html" "/articles/$name.html" --metadata=article:true
 done
 python3 scripts/build_blog.py
+mkdir -p dist/projects
+cp templates/repositories.html dist/projects/index.html
 echo 'Built dist/'

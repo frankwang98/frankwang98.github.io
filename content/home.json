@@ -165,32 +165,6 @@
         "title": "当前项目",
         "cards": [
           {
-            "name": "ROS2Drive-Cloud",
-            "description": "ROS2Drive 的车云协同配套项目，已具备任务控制台、边缘网关和只读车队监控页面。",
-            "tags": [
-              {
-                "label": "FastAPI"
-              },
-              {
-                "label": "MQTT"
-              },
-              {
-                "label": "Web"
-              }
-            ],
-            "links": [
-              {
-                "url": "https://frankwang98.asia/ROS2Drive-Cloud/",
-                "label": "↗ 打开控制台"
-              },
-              {
-                "url": "https://github.com/frankwang98/ROS2Drive-Cloud",
-                "label": "↗ GitHub"
-              }
-            ],
-            "notes": []
-          },
-          {
             "name": "ROS2Drive",
             "description": "建设中 · 面向低速无人车辆的 ROS2 / C++ 运行时参考实现，围绕任务、规划、控制与安全组织系统。",
             "tags": [
@@ -212,6 +186,51 @@
               {
                 "url": "https://github.com/frankwang98/ROS2Drive/blob/main/docs/architecture.md",
                 "label": "↗ 架构文档"
+              }
+            ],
+            "notes": []
+          },
+          {
+            "name": "AILab",
+            "description": "AI 模型训练、感知、推理部署与 Agent 工程实践。",
+            "tags": [
+              {
+                "label": "AI"
+              },
+              {
+                "label": "Deep Learning"
+              },
+              {
+                "label": "Agent"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://github.com/frankwang98/AILab",
+                "label": "↗ GitHub"
+              }
+            ],
+            "notes": []
+          },
+          {
+            "name": "webnav",
+            "description": "网址导航与互联网探索。",
+            "tags": [
+              {
+                "label": "Web"
+              },
+              {
+                "label": "Tools"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://frankwang98.asia/webnav/",
+                "label": "↗ 打开网站"
+              },
+              {
+                "url": "https://github.com/frankwang98/webnav",
+                "label": "↗ GitHub"
               }
             ],
             "notes": []
@@ -247,6 +266,58 @@
       {
         "title": "历史项目",
         "cards": [
+          {
+            "name": "RoboFleet",
+            "description": "已归档 · 机器人车队监控与任务下发参考项目。",
+            "tags": [
+              {
+                "label": "FastAPI"
+              },
+              {
+                "label": "MQTT"
+              },
+              {
+                "label": "Web"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://frankwang98.github.io/RoboFleet/",
+                "label": "↗ 打开网站"
+              },
+              {
+                "url": "https://github.com/frankwang98/RoboFleet",
+                "label": "↗ GitHub"
+              }
+            ],
+            "notes": []
+          },
+          {
+            "name": "LifeSimulator",
+            "description": "已归档 · 人生平行世界模拟器。",
+            "tags": [
+              {
+                "label": "C++"
+              },
+              {
+                "label": "WASM"
+              },
+              {
+                "label": "Simulation"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://frankwang98.github.io/LifeSimulator/",
+                "label": "↗ 打开网站"
+              },
+              {
+                "url": "https://github.com/frankwang98/LifeSimulator",
+                "label": "↗ GitHub"
+              }
+            ],
+            "notes": []
+          },
           {
             "name": "ip-CLI",
             "description": "IP / 网络工具命令行，pip 包 ipdisp。",

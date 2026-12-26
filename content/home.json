@@ -1,6 +1,6 @@
 {
   "title": "Frank Wang — Robotics Engineer · AI Explorer · Tech Creator",
-  "description": "Robotics · Autonomous Driving · C++ · AI · ROS2. 技术实践 · 工程经验 · 个人成长。",
+  "description": "Frank Wang 的机器人与自动驾驶工程实践、独立产品和知识笔记。",
   "nav": {
     "topnav": {
       "href": "#hero",
@@ -89,8 +89,8 @@
         "text": "Robotics Engineer · AI Explorer · Tech Creator"
       },
       "tagline": {
-        "text": "探索机器人、AI 与未来科技。",
-        "text_2": "分享技术实践、工程经验、效率工具与个人成长。"
+        "text": "用 C++ 和 ROS 2 开发机器人与自动驾驶系统。",
+        "text_2": "也做独立产品，帮人找到好用的网站和值得看的视频。"
       }
     }
   },
@@ -115,7 +115,7 @@
           "text_3": "。"
         },
         "p_2": {
-          "text": "希望用技术实践和内容分享，记录探索未来科技的过程。"
+          "text": "业余维护 WebNav 和 VidNav，并在 Awesome Hub 记录技术实践与生活经验。"
         },
         "chips": {
           "chip_items": [
@@ -162,11 +162,11 @@
     "description": "当前项目与历史作品。",
     "groups": [
       {
-        "title": "当前项目",
+        "title": "精选项目",
         "cards": [
           {
             "name": "ROS2Drive",
-            "description": "建设中 · 面向低速无人车辆的 ROS2 / C++ 运行时参考实现，围绕任务、规划、控制与安全组织系统。",
+            "description": "用 C++ 和 ROS 2 串联低速无人车的任务、规划与控制，在 Studio 回放仿真轨迹。",
             "tags": [
               {
                 "label": "C++"
@@ -192,7 +192,7 @@
           },
           {
             "name": "AILab",
-            "description": "AI 模型训练、感知、推理部署与 Agent 工程实践。",
+            "description": "从训练到部署，记录感知模型、推理和 AI Agent 实验。",
             "tags": [
               {
                 "label": "AI"
@@ -213,8 +213,8 @@
             "notes": []
           },
           {
-            "name": "webnav",
-            "description": "网址导航与互联网探索。",
+            "name": "WebNav",
+            "description": "按分类发现网站，搜索并收藏常用工具。",
             "tags": [
               {
                 "label": "Web"
@@ -236,8 +236,48 @@
             "notes": []
           },
           {
+            "tags": [
+              {
+                "label": "Video"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://frankwang98.asia/VidNav/",
+                "label": "↗ 打开网站"
+              },
+              {
+                "url": "https://github.com/frankwang98/VidNav",
+                "label": "↗ GitHub"
+              }
+            ],
+            "notes": [],
+            "name": "VidNav",
+            "description": "按主题浏览 YouTube 和哔哩哔哩视频，筛选后前往原站观看。"
+          },
+          {
+            "tags": [
+              {
+                "label": "Knowledge"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://frankwang98.asia/awesome_hub/",
+                "label": "↗ 打开网站"
+              },
+              {
+                "url": "https://github.com/frankwang98/awesome_hub",
+                "label": "↗ GitHub"
+              }
+            ],
+            "notes": [],
+            "name": "Awesome Hub",
+            "description": "整理技术、健康、财富与人际关系中的实践经验。"
+          },
+          {
             "name": "ModernLife101",
-            "description": "用 2 至 3 分钟读懂一个现代生活问题，再沿链接继续探索真实世界。",
+            "description": "用两三分钟读懂一个现代生活问题，再沿资料链接深入探索。",
             "tags": [
               {
                 "label": "Knowledge"
@@ -260,6 +300,44 @@
               }
             ],
             "notes": []
+          }
+        ]
+      },
+      {
+        "title": "微信小程序与小游戏",
+        "cards": [
+          {
+            "name": "远离上班",
+            "description": "记录工作时间，查看下班倒计时、收入估算与个人目标。",
+            "tags": [
+              {
+                "label": "WeChat Mini-App"
+              }
+            ],
+            "links": [],
+            "notes": [
+              {
+                "label": "↗ 微信搜索「远离上班」"
+              }
+            ]
+          },
+          {
+            "name": "柠檬大消除",
+            "description": "休闲小游戏，水果消除玩法。",
+            "tags": [
+              {
+                "label": "WeChat Mini-App"
+              },
+              {
+                "label": "Game"
+              }
+            ],
+            "links": [],
+            "notes": [
+              {
+                "label": "↗ 微信搜索「柠檬大消除」"
+              }
+            ]
           }
         ]
       },
@@ -343,39 +421,6 @@
               }
             ],
             "notes": []
-          },
-          {
-            "name": "柠檬百宝盒",
-            "description": "微信小程序，日常实用工具集合。",
-            "tags": [
-              {
-                "label": "WeChat Mini-App"
-              }
-            ],
-            "links": [],
-            "notes": [
-              {
-                "label": "↗ 微信搜索「柠檬百宝盒」"
-              }
-            ]
-          },
-          {
-            "name": "柠檬大消除",
-            "description": "休闲小游戏，水果消除玩法。",
-            "tags": [
-              {
-                "label": "WeChat Mini-App"
-              },
-              {
-                "label": "Game"
-              }
-            ],
-            "links": [],
-            "notes": [
-              {
-                "label": "↗ 微信搜索「柠檬大消除」"
-              }
-            ]
           }
         ]
       }

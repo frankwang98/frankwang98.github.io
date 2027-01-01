@@ -18,6 +18,7 @@ bash preview.sh --serve
 - `content/home.json`：首页介绍、项目、自媒体账号与导航链接；按区块组织，`*_items` 数组可增删同类条目。
 - `templates/home.html` 与 `templates/home-fragments.json`：首页布局，由构建脚本填入内容；日常无需修改。
 - `404.md`：错误页内容。
+- `scripts/build_nav_aliases.py` 与 `assets/js/nav-aliases.js`：WebNav、VidNav 的小写入口及其他大小写组合兼容，保留查询参数和锚点；不影响正常网址和其他 404 页面。
 - `assets/css/site.css`：共享样式；`assets/css/404.css`：错误页样式。
 - `assets/js/site.js`：主题、导航与能力雷达。
 - `templates/page.html`：共享 HTML 模板，读取 Markdown 的 title、description 等元信息。

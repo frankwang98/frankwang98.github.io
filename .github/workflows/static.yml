@@ -29,7 +29,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/refresh_repositories.py
       - run: bash scripts/build.sh
-      - run: node --check assets/js/site.js && node --check assets/js/blog.js && node --check assets/js/repositories.js
+      - run: node --check assets/js/site.js && node --check assets/js/blog.js && node --check assets/js/repositories.js && node --check assets/js/nav-aliases.js && node scripts/test_nav_aliases.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

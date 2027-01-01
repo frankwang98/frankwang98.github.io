@@ -22,6 +22,7 @@ pandoc --standalone --template=templates/page.html -f markdown -t html5 \
   dist/home-body.md -o dist/index.html
 rm dist/home-body.md dist/home-meta.json
 render 404.md dist/404.html /404.html --metadata=notfound:true --metadata=noindex:true
+python3 scripts/build_nav_aliases.py
 for source in content/articles/*.md; do
   [ -f "$source" ] || continue
   name="$(basename "$source" .md)"
